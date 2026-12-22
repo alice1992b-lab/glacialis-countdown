@@ -44,13 +44,20 @@ h1{font-size:68px;letter-spacing:-2px;margin:17px 0 10px}
 .logo,.date{filter:drop-shadow(0 2px 5px #26070b);z-index:3}
 .complete h1{font-size:108px;margin-top:55px}
 .complete .message{font-size:30px;line-height:1.35}
+/* Original Glacialis silhouette, with festive green fur texture. */
+.logo-wrap{position:absolute;left:54px;top:48px;width:78px;height:49px;z-index:3;filter:drop-shadow(0 2px 6px #24060c)}
+.logo-wrap .logo{position:static;display:block;width:100%;height:100%;object-fit:contain;filter:brightness(0) saturate(100%) invert(75%) sepia(80%) saturate(515%) hue-rotate(25deg) brightness(105%)}
+@supports ((-webkit-mask-image:url('logo.webp')) or (mask-image:url('logo.webp'))){
+.logo-wrap .logo{visibility:hidden}
+.logo-wrap:after{content:'';position:absolute;inset:0;background:#91c832 url('pelliccia-verde.png') center center/cover no-repeat;-webkit-mask:url('logo.webp') center center/contain no-repeat;mask:url('logo.webp') center center/contain no-repeat}
+}
 </style>
 </head>
 <body>
 <main class="stage" id="stage">
 <div class="glow g1"></div><div class="glow g2"></div><div class="frame"></div>
 <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
-<img class="logo" src="logo.webp" alt="Glacialis"><div class="date">25 DICEMBRE 2026</div>
+<div class="logo-wrap" role="img" aria-label="Glacialis"><img class="logo" src="logo.webp" alt=""></div><div class="date">25 DICEMBRE 2026</div>
 <div class="particles" id="particles" aria-hidden="true"></div>
 <div class="content" id="content">
 <div class="eyebrow" id="eyebrow">La magia delle feste</div>
