@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Countdown di Natale | Glacialis</title>
+<title>Countdown di Natale – Grinch | Glacialis</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#30080f;color:#fff4e2}body{font-family:Arial,Helvetica,sans-serif}
 .stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;overflow:hidden;transform-origin:center;background:radial-gradient(ellipse at 50% 33%,#78202d 0%,#4c0c18 50%,#24060c 100%)}
@@ -29,6 +29,21 @@ h1{font-family:Georgia,'Times New Roman',serif;font-size:95px;font-weight:normal
 .message{font-size:24px;font-weight:normal;color:#f3dcc0;margin:29px 0 0;letter-spacing:.3px}
 .complete h1{font-size:130px;margin-top:65px}.complete .clock{display:none}.complete .message{font-size:34px;margin-top:40px}.complete .rule{margin-top:32px}
 @media(prefers-reduced-motion:reduce){.star,.snow{animation:none}}
+/* Grinch edition: leave the sides free for the hands. */
+.frame,.corner{display:none}
+.stage{background:#5b101a url('sfondo-grinch.png') center center/cover no-repeat}
+.stage:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 13%,rgba(51,5,12,.18) 30%,rgba(51,5,12,.24) 50%,rgba(51,5,12,.18) 70%,transparent 87%);pointer-events:none}
+.content{inset:140px 300px 55px}
+h1{font-size:68px;letter-spacing:-2px;margin:17px 0 10px}
+.eyebrow{font-size:16px;letter-spacing:5px;color:#d9e5a0}
+.clock{gap:12px}
+.unit{width:160px;height:162px;background:linear-gradient(145deg,rgba(63,24,27,.91),rgba(40,9,16,.91));border:1px solid #d5bc72}
+.num{font-size:71px;color:#ffe4ad}
+.label{font-size:13px;letter-spacing:2px}
+.message{font-size:24px;color:#fff4db;text-shadow:0 2px 6px #24030a}
+.logo,.date{filter:drop-shadow(0 2px 5px #26070b);z-index:3}
+.complete h1{font-size:108px;margin-top:55px}
+.complete .message{font-size:30px;line-height:1.35}
 </style>
 </head>
 <body>
