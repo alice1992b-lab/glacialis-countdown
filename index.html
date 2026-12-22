@@ -1,10 +1,75 @@
-<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Glacialis Christmas drinks</title><style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 25%,#92253b,#390912 85%);color:white;font-family:Arial,sans-serif}.stage{position:relative;width:min(100vw,177.78vh);height:min(100vh,56.25vw);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:21.6px;padding:28.8px 51.2px}header{width:90%;position:absolute;top:5%;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between;color:#efd5a2;font-size:25.6px;letter-spacing:.15em}header img{display:block;width:6%;max-width:6%;height:auto;max-height:24px;object-fit:contain;object-position:left;flex:0 0 6%;min-width:0}h1{font:italic 66.56px Georgia,serif;color:#f5deb1;margin:50.4px 0 0}h2{font-size:46.08px;letter-spacing:.09em;margin:0}#date{font-size:35.84px;color:#efd5a2}.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:25.6px;width:92%}.unit{border:1px solid #d7b777;background:#ffffff12;border-radius:19.2px;padding:14.4px 0}.unit b{display:block;font-size:102.4px;font-variant-numeric:tabular-nums}.unit span{font-size:25.6px;letter-spacing:.1em;color:#efd5a2}footer{font:italic 38.4px Georgia,serif;color:#fff1d8}.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none}.flake{position:absolute;top:-10%;color:white;opacity:.3;animation:fall linear infinite}@keyframes fall{to{transform:translate(6vw,120vh) rotate(180deg)}}@media(prefers-reduced-motion:reduce){.flake{animation:none}}#done{font-size:64.0px;color:#f5deb1;max-width:90%}[hidden]{display:none!important}
-
-/* Dimensioni originali, scalate uniformemente anche nei browser meno recenti. */
-.stage{width:1280px;height:720px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(1);gap:21.6px;padding:28.8px 51.2px}
-header img{max-height:48px!important}
-</style></head><body><div class="snow" aria-hidden="true"></div><main class="stage"><header><img src="data:image/webp;base64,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" alt="Glacialis" style="width:6%;max-width:6%;height:auto;max-height:24px;display:block"><span>CHRISTMAS 2026</span></header><h1>Glacialis Christmas drinks</h1><h2>APERITIVO NATALIZIO</h2><div id="date">Giovedì 17 dicembre 2026 · ore 17:30</div><div class="numbers" id="numbers"><div class="unit"><b id="d">00</b><span>GIORNI</span></div><div class="unit"><b id="h">00</b><span>ORE</span></div><div class="unit"><b id="m">00</b><span>MINUTI</span></div><div class="unit"><b id="s">00</b><span>SECONDI</span></div></div><div id="done" hidden>È arrivato il momento di brindare insieme!</div><footer id="footer">Brindiamo insieme al Natale!</footer></main><script>
-function fit(){document.querySelector('.stage').style.transform='translate(-50%,-50%) scale('+Math.min(window.innerWidth/1280,window.innerHeight/720)+')'}window.addEventListener('resize',fit);fit();
-const target=Date.parse('2026-12-17T17:30:00+01:00');const $=id=>document.getElementById(id);function tick(){let t=Math.max(0,Math.ceil((target-Date.now())/1000));if(!t){$('numbers').hidden=true;$('done').hidden=false;$('footer').textContent='Buon Natale a tutto il team Glacialis!';return}for(const [id,n] of [['d',Math.floor(t/86400)],['h',Math.floor(t/3600)%24],['m',Math.floor(t/60)%60],['s',t%60]])$(id).textContent=String(n).padStart(2,'0')}tick();setInterval(tick,250);for(let i=0;i<42;i++){let f=document.createElement('span');f.className='flake';f.textContent='❄';f.style.cssText=`left:${Math.random()*100}%;font-size:${10+Math.random()*20}px;animation-duration:${7+Math.random()*13}s;animation-delay:-${Math.random()*20}s`;document.querySelector('.snow').append(f)}
-</script></body></html>
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Countdown di Natale | Glacialis</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#30080f;color:#fff4e2}body{font-family:Arial,Helvetica,sans-serif}
+.stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;overflow:hidden;transform-origin:center;background:radial-gradient(ellipse at 50% 33%,#78202d 0%,#4c0c18 50%,#24060c 100%)}
+.frame{position:absolute;inset:23px;border:1px solid rgba(236,199,131,.42);pointer-events:none}
+.corner{position:absolute;width:69px;height:69px;border-color:#e4bd7d;border-style:solid;border-width:0;opacity:.85}
+.tl{left:23px;top:23px;border-top-width:3px;border-left-width:3px}.tr{right:23px;top:23px;border-top-width:3px;border-right-width:3px}.bl{left:23px;bottom:23px;border-bottom-width:3px;border-left-width:3px}.br{right:23px;bottom:23px;border-bottom-width:3px;border-right-width:3px}
+.logo{position:absolute;left:54px;top:49px;width:66px;height:42px;object-fit:contain;z-index:3}
+.date{position:absolute;right:57px;top:58px;font-size:16px;letter-spacing:3px;color:#e8c68b}
+.glow{position:absolute;border-radius:50%;filter:blur(37px);background:#d39a45;opacity:.10;width:220px;height:220px}.g1{left:-96px;top:150px}.g2{right:-85px;bottom:45px}
+.particles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;color:#f6d79e;text-shadow:0 0 11px #efb754;animation:twinkle 4s ease-in-out infinite;line-height:1}
+.snow{position:absolute;top:-30px;border-radius:50%;background:#fff5e0;opacity:.3;animation:fall linear infinite}
+@keyframes twinkle{0%,100%{opacity:.23;transform:scale(.75)}50%{opacity:.9;transform:scale(1.13)}}
+@keyframes fall{from{transform:translate(0,-20px)}to{transform:translate(45px,790px)}}
+.content{position:absolute;inset:110px 120px 55px;text-align:center;z-index:2}
+.eyebrow{font-size:17px;font-weight:bold;letter-spacing:7px;color:#e6c286;text-transform:uppercase}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:95px;font-weight:normal;line-height:1.04;margin:17px 0 10px;letter-spacing:-3px;color:#fff5df;text-shadow:0 5px 25px #210309}
+.rule{display:flex;align-items:center;justify-content:center;gap:12px;color:#e6bc76;font-size:18px;margin:17px auto 27px}.rule:before,.rule:after{content:'';height:1px;width:126px;background:linear-gradient(90deg,transparent,#e0b778)}.rule:after{transform:rotate(180deg)}
+.clock{display:flex;justify-content:center;gap:18px}
+.unit{width:205px;height:182px;border:1px solid #c39354;border-radius:15px;background:linear-gradient(150deg,rgba(255,235,195,.105),rgba(22,2,6,.22));box-shadow:0 13px 30px rgba(27,0,6,.22);display:flex;flex-direction:column;justify-content:center;align-items:center}
+.num{font-family:Georgia,'Times New Roman',serif;font-size:87px;line-height:1;color:#ffe4ae;font-variant-numeric:tabular-nums;letter-spacing:-3px}
+.label{font-size:15px;text-transform:uppercase;letter-spacing:3.2px;margin-top:12px;color:#f7e4c8}
+.message{font-size:24px;font-weight:normal;color:#f3dcc0;margin:29px 0 0;letter-spacing:.3px}
+.complete h1{font-size:130px;margin-top:65px}.complete .clock{display:none}.complete .message{font-size:34px;margin-top:40px}.complete .rule{margin-top:32px}
+@media(prefers-reduced-motion:reduce){.star,.snow{animation:none}}
+</style>
+</head>
+<body>
+<main class="stage" id="stage">
+<div class="glow g1"></div><div class="glow g2"></div><div class="frame"></div>
+<div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+<img class="logo" src="logo.webp" alt="Glacialis"><div class="date">25 DICEMBRE 2026</div>
+<div class="particles" id="particles" aria-hidden="true"></div>
+<div class="content" id="content">
+<div class="eyebrow" id="eyebrow">La magia delle feste</div>
+<h1 id="heading">Countdown al Natale</h1>
+<div class="rule">✦</div>
+<div class="clock" aria-label="Tempo rimanente al Natale">
+<div class="unit"><span id="days" class="num">00</span><span class="label">Giorni</span></div>
+<div class="unit"><span id="hours" class="num">00</span><span class="label">Ore</span></div>
+<div class="unit"><span id="minutes" class="num">00</span><span class="label">Minuti</span></div>
+<div class="unit"><span id="seconds" class="num">00</span><span class="label">Secondi</span></div>
+</div>
+<p class="message" id="message">Buone feste a tutti!</p>
+</div>
+</main>
+<script>
+(function(){
+var target = Date.parse('2026-12-25T00:00:00+01:00');
+var stage=document.getElementById('stage');
+function resize(){var s=Math.max(.001,Math.min(window.innerWidth/1280,window.innerHeight/720));stage.style.transform='translate(-50%,-50%) scale('+s+')';}
+window.addEventListener('resize',resize);resize();
+function pad(n){return n<10?'0'+n:String(n);}
+function update(){
+ var left=Math.max(0,Math.ceil((target-Date.now())/1000));
+ if(left===0){document.getElementById('content').classList.add('complete');document.getElementById('eyebrow').textContent='È arrivato il Natale';document.getElementById('heading').textContent='Buon Natale!';document.getElementById('message').textContent='Tanti auguri a tutti voi e alle vostre famiglie.';return;}
+ document.getElementById('days').textContent=pad(Math.floor(left/86400));
+ document.getElementById('hours').textContent=pad(Math.floor(left%86400/3600));
+ document.getElementById('minutes').textContent=pad(Math.floor(left%3600/60));
+ document.getElementById('seconds').textContent=pad(left%60);
+}
+update();setInterval(update,250);
+var p=document.getElementById('particles'),seed=81;
+function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646;}
+for(var i=0;i<38;i++){var e=document.createElement('span');e.className='star';e.textContent=i%3===0?'✦':'·';var side=i%2;var x=side?100+rnd()*70:1110+rnd()*90;e.style.left=x+'px';e.style.top=(105+rnd()*535)+'px';e.style.fontSize=(10+rnd()*20)+'px';e.style.animationDelay=(-rnd()*5)+'s';p.appendChild(e);}
+for(var j=0;j<39;j++){var f=document.createElement('i');f.className='snow';var size=1+rnd()*4;f.style.width=size+'px';f.style.height=size+'px';f.style.left=(rnd()*1280)+'px';f.style.animationDuration=(13+rnd()*19)+'s';f.style.animationDelay=(-rnd()*32)+'s';p.appendChild(f);}
+})();
+</script>
+</body></html>
